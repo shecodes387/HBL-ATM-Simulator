@@ -14,16 +14,16 @@ This project demonstrates fundamental low-level programming concepts and practic
 
 ## ✨ Features
 
-- PIN Authentication: Secure-style login interface using a four-digit PIN.
-- Masked PIN Input: Displays asterisks (*) instead of entered PIN digits.
-- Balance Inquiry: Check the current account balance.
-- Cash Deposit: Add money to the account balance.
-- Cash Withdrawal: Withdraw money after checking available balance.
-- Insufficient Balance Detection: Prevents withdrawals exceeding the available balance.
-- Interactive ATM Menu: Provides options for different banking operations.
-- Colorful DOS Interface: Uses BIOS video interrupts for colored text output.
-- Session Management: Provides logout and exit functionality.
-- Input and Output Handling: Uses DOS interrupts for keyboard input and displaying information.
+- **PIN Authentication:** Secure-style login interface using a four-digit PIN.
+- **Masked PIN Input:** Displays asterisks (*) instead of entered PIN digits.
+- **Balance Inquiry:** Check the current account balance.
+- **Cash Deposit:** Add money to the account balance.
+- **Cash Withdrawal:** Withdraw money after checking available balance.
+- **Insufficient Balance Detection:** Prevents withdrawals exceeding the available balance.
+- **Interactive ATM Menu:** Provides options for different banking operations.
+- **Colorful DOS Interface:** Uses BIOS video interrupts for colored text output.
+- **Session Management:** Provides logout and exit functionality.
+- **Input and Output Handling:** Uses DOS interrupts for keyboard input and displaying information.
 
 ## 🛠️ Technologies Used
 
@@ -33,10 +33,10 @@ This project demonstrates fundamental low-level programming concepts and practic
 - Emulator: DOSBox
 - Memory Model: 16-Bit Real Mode
 - Program Format: COM Executable
-- Interrupts:
+- **Interrupts:**
   - INT 10h – BIOS Video Services
   - INT 21h – DOS Services
-- Core Concepts:
+- **Core Concepts:**
   - Registers and Memory
   - Arithmetic Operations
   - Conditional Jumps
@@ -92,15 +92,21 @@ The ATM simulator will start inside DOSBox.
 # 🔐 Default Login Credentials
 
 Credential| Value
+
 PIN| 1234
+
 Initial Balance| Rs. 10,000
 
 # 💳 Available ATM Operations
 
 Option| Operation
+
 1| Check Balance
+
 2| Deposit Cash
+
 3| Withdraw Cash
+
 4| Logout & Exit
 
 # 🎯 Project Objective
