@@ -91,23 +91,23 @@ The ATM simulator will start inside DOSBox.
 
 # 🔐 Default Login Credentials
 
-Credential| Value
-
-PIN| 1234
-
+     Credential| Value
+     
+            PIN| 1234
+            
 Initial Balance| Rs. 10,000
 
 # 💳 Available ATM Operations
 
 Option| Operation
 
-1| Check Balance
+     1| Check Balance
 
-2| Deposit Cash
+     2| Deposit Cash
 
-3| Withdraw Cash
+     3| Withdraw Cash
 
-4| Logout & Exit
+     4| Logout & Exit
 
 # 🎯 Project Objective
 
