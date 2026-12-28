@@ -1,0 +1,22 @@
+# DOS executable files
+*.com
+*.exe
+
+# Assembly object files
+*.obj
+*.o
+
+# Listing files
+*.lst
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
