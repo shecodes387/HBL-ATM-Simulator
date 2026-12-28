@@ -9,7 +9,7 @@ inp         times 4 db 0
 bal         dw 10000
 count       db 4
 temp_val    dw 0
-choice      db 0        ; <-- choice yahan store hogi
+choice      db 0        
 
 login_t     db '+===========================================+',13,10
             db '|           HBL ATM - PIN REQUIRED          |',13,10
@@ -102,7 +102,7 @@ readp:
 
 checkp:
     mov al, [si]
-    mov ah, [di]        ; AH use karo BL bachane ke liye
+    mov ah, [di]        
     cmp al, ah
     jne wrong
     inc si
@@ -139,7 +139,7 @@ menu:
     mov ah, 0Ch
     mov al, 01h
     int 21h
-    mov [choice], al    ; <-- register mein nahi, memory mein save
+    mov [choice], al    
 
     mov al, [choice]
     cmp al, '1'
@@ -225,7 +225,7 @@ exit:
 ; ***************************************************************
 print_color:
     pusha
-    mov si, dx          ; SI = string pointer
+    mov si, dx          
 
 .loop:
     mov al, [si]
@@ -239,7 +239,7 @@ print_color:
     mov ah, 09h
     mov bh, 0
     mov cx, 1
-    int 10h             ; print with color in BL
+    int 10h             
 
     ; advance cursor
     mov ah, 03h
@@ -271,7 +271,7 @@ readnum:
     push bx
     push cx
 
-    xor bx, bx          ; BX = accumulator
+    xor bx, bx         
 
 .r1:
     mov ah, 1
@@ -280,12 +280,12 @@ readnum:
     je .rdone
 
     sub al, '0'
-    xor ah, ah          ; AX = digit (no DX corruption)
+    xor ah, ah          
     push ax
 
     mov ax, bx
     mov cx, 10
-    mul cx              ; AX = BX*10  -- CX use, DX safe
+    mul cx              
     
     pop cx
     add ax, cx
@@ -313,7 +313,7 @@ printnum:
 
 .p1:
     xor dx, dx
-    div bx              ; AX=quotient, DX=remainder
+    div bx              
     push dx
     inc cx
     cmp ax, 0
@@ -323,7 +323,7 @@ printnum:
     pop dx
     add dl, '0'
     mov ah, 02h
-    int 21h             ; print DL
+    int 21h             
     loop .p2
 
     pop dx
